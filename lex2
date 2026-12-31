@@ -1,0 +1,11 @@
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ whoami
+myth
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ id
+uid=1000(myth) gid=1000(myth) groups=1000(myth),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ who
+1000     seat0        2026-12-31 11:38
+1000     tty2         2026-12-31 11:38
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ w
+ 12:07:45 up 29 min,  1 user,  load average: 0.62, 0.45, 0.31
+USER     TTY      FROM             LOGIN@   IDLE   JCPU   PCPU  WHAT
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ INSPECT USER AND SESSION DETAILS

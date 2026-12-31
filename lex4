@@ -1,0 +1,21 @@
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ cd
+myth@Myth-HP-Laptop-15s-fq5xxx:~$ cd LinuxPractiseExercises
+bash: cd: LinuxPractiseExercises: No such file or directory
+myth@Myth-HP-Laptop-15s-fq5xxx:~$ cd LinuxPracticeExercises
+bash: cd: LinuxPracticeExercises: No such file or directory
+myth@Myth-HP-Laptop-15s-fq5xxx:~$ cd NSECIT401P
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ cd LinuxPracticeExercises
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ pwd
+/home/myth/NSECIT401P/LinuxPracticeExercises
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ cd /
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ pwd
+/
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ cd ..
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ cd -
+/
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ cd ~/LinuxPracticeExercises
+bash: cd: /home/myth/LinuxPracticeExercises: No such file or directory
+myth@Myth-HP-Laptop-15s-fq5xxx:/$ cd ~/NSECIT401P
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ realpath .
+/home/myth/NSECIT401P
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ 

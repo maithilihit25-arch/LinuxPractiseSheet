@@ -1,0 +1,24 @@
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/Practical04$ pwd
+/home/myth/NSECIT401P/Practical04
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/Practical04$ cd
+myth@Myth-HP-Laptop-15s-fq5xxx:~$ ls
+Desktop  Documents  Downloads  Music  N-PCCIT401P  NSECIT401P  Pictures  Public  Templates  Videos  indroduction.txt  introduction.txt  snap
+myth@Myth-HP-Laptop-15s-fq5xxx:~$ cd NSECIT401P
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ uname -a
+Linux Myth-HP-Laptop-15s-fq5xxx 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ uname -r
+7.0.0-48-generic
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P$ IDENTIFY LINUX DISTRIBUTION AND KERNEL(PRACTICE EXCERSISE 1)

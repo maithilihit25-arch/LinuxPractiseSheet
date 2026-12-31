@@ -1,0 +1,10 @@
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir Docs
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir Data
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir Scripts
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir Backup
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ ls
+ Backup   Data   Docs  'Module 1'   Scripts
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir -p Docs Data Scripts Backup
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ ls
+ Backup   Data   Docs  'Module 1'   Scripts
+myth@Myth-HP-Laptop-15s-fq5xxx:~/NSECIT401P/LinuxPracticeExercises$ mkdir -p
